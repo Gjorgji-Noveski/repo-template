@@ -22,4 +22,4 @@ new_adr = any(f.startswith("adr/") for f in added)
 
 if before != after and not new_adr:
     print(f"Dependencies changed: +{sorted(after - before)} -{sorted(before - after)}")
-    print("If this is a technology decision, add an ADR in adr/ (or ask Claude: 'write an ADR').")
+    print("If this is a technology decision, add an ADR in adr/ (or ask your coding assistant: 'write an ADR').")
