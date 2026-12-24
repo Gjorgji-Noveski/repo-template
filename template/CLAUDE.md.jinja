@@ -10,7 +10,6 @@ Client: {{ client }}. Scope: {{ scope }} (see `adr/0001-*`).
 ## How to work
 - YAGNI. Build the smallest thing that solves today's task. No speculative abstractions, options, or layers.
 - Duplication is fine until the third copy.
-- Plan before any non-trivial change; check the plan against `GOAL.md`.
 - Keep diffs small and on one topic. Don't refactor unrelated code.
 - `experiments/` holds throwaway exploration. Product code lives in `src/`. Never import from `experiments/` in `src/`.
 
