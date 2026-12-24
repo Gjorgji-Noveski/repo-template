@@ -28,7 +28,7 @@ uvx copier update
 
 ## The workflow
 1. **Kickoff:** ask Claude to "go through CHECKLIST.md with me". It asks the questions one by one, then writes:
-   - `adr/0001`: what we're building (POC/MVP/production). Confirm it with the client.
+   - `adr/0001`: what we're building (POC/MVP/production).
    - `GOAL.md`: the objective and current work.
    - `docs/architecture.md`: a simple diagram.
 2. **Each feature:** describe it → Claude plans → you approve → Claude builds → you review → "create a PR".
