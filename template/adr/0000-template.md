@@ -1,5 +1,5 @@
 # NNNN. Decision title
-<Example: 0003. Use Amazon Bedrock (Claude) for abstract summarisation>
+<Example: 0003. Use Amazon Bedrock (Sonnet 5) for abstract summarisation>
 
 - Status: Proposed        <!-- Proposed | Accepted | Superseded by NNNN -->
 - Date: YYYY-MM-DD
