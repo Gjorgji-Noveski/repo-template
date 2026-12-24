@@ -23,7 +23,7 @@ uvx copier update
 | `adr/` | Decision records: what we decided and why | Append-only |
 | `docs/architecture.md` | Mermaid diagram of the system | When components change |
 | `experiments/` | Throwaway exploration | Freely |
-| `.claude/skills/` | `adr`, `pr`: trigger by asking in plain words | |
+| `.claude/skills/` | `adr`, `pr`, `architecture`: trigger by asking in plain words | |
 | `.pre-commit-config.yaml` | ruff, uv lock, hygiene, ADR reminder; works on any git host | |
 
 ## The workflow
