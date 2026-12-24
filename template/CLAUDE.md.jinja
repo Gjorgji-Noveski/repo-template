@@ -1,0 +1,26 @@
+# {{ project_name }}
+
+Client: {{ client }}. Scope: {{ scope }} (see `adr/0001-*`).
+
+## Read first
+- `GOAL.md`: what we're trying to achieve now. Every change must serve it. If a request doesn't, say so before starting.
+- `adr/`: decisions already made. Don't re-propose a superseded approach.
+- `docs/architecture.md`: the shape of the system.
+
+## How to work
+- YAGNI. Build the smallest thing that solves today's task. No speculative abstractions, options, or layers.
+- Duplication is fine until the third copy.
+- Plan before any non-trivial change; check the plan against `GOAL.md`.
+- Keep diffs small and on one topic. Don't refactor unrelated code.
+- `experiments/` holds throwaway exploration. Product code lives in `src/`. Never import from `experiments/` in `src/`.
+
+## Decisions (ADRs)
+When the user picks a technology, changes direction, abandons an approach, adds or removes a dependency or component, or concludes an experiment, offer in one line to draft an ADR (the `adr` skill). Don't nag: offer once per decision.
+
+## This file
+Only stable rules go here. No status, todos, or findings: status goes in `GOAL.md`, decisions in `adr/`.
+
+## Commands
+- Install: `uv sync`
+- Test: `uv run pytest`
+- Lint/format: `uv run pre-commit run --all-files`

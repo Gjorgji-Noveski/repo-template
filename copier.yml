@@ -1,0 +1,23 @@
+_subdirectory: template
+_preserve_symlinks: true
+_answers_file: .copier-answers.yml
+
+project_name:
+  type: str
+  help: Project name (human readable)
+project_slug:
+  type: str
+  default: "{{ project_name | lower | replace(' ', '-') }}"
+package_name:
+  type: str
+  default: "{{ project_slug | replace('-', '_') }}"
+client:
+  type: str
+  help: Client name
+scope:
+  type: str
+  help: What are we building? (confirm with the client in ADR-0001)
+  choices: [POC, MVP, Production]
+python_version:
+  type: str
+  default: "3.13"
