@@ -23,8 +23,3 @@ Go through this at kickoff, e.g. ask Claude: "go through CHECKLIST.md with me". 
 - [ ] Who owns and runs it after handover
 - [ ] Where the code lives (repo host) and what tooling we can use there
 
-## When done
-1. List the unknowns as questions for the client.
-2. Write `adr/0001-what-we-are-building.md`: scope (POC/MVP/Production), what's in and out, key constraints. Confirm it with the client.
-3. Fill in `GOAL.md`.
-4. Draw a simple diagram in `docs/architecture.md` (fewer than 10 boxes).
