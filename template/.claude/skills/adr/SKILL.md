@@ -1,6 +1,6 @@
 ---
 name: adr
-description: Use when the user asks to write, draft or record an ADR or decision, or accepts your offer to record one (technology choice, direction change, dropped approach, experiment conclusion).
+description: Use when the user asks to write, draft or record an ADR or decision, or accepts your offer to record one (technology choice, direction change, dropped approach, experiment conclusion, etc.).
 ---
 
 # Write an ADR

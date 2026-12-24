@@ -27,8 +27,6 @@ One or two sentences: the goal this serves (link GOAL.md item or ticket).
 ## What
 - Bullet list of changes
 
-## How to test
-Commands or steps.
 
 ## Decisions
 ADR links, or "None".
