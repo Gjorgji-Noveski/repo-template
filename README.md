@@ -1,35 +1,30 @@
 # repo-template
 
-A [Copier](https://copier.readthedocs.io/) template for client projects worked on with coding agents (Claude Code, Codex, ...). It keeps the goal, decisions and architecture visible so the team and its agents stay on track.
+A [Copier](https://copier.readthedocs.io/) template for client projects worked on with coding agents (Claude Code, Codex, ...).
 
-## Use it
+The aim of this repo is to provide a scaffold/template you can use, that makes the project's goal, decision, and architecture visible, so that the team and the coding assistant stay on track.
+
+
+## How to use it
+
+Install [uv](https://docs.astral.sh/uv/) if you don't have it:
+
 ```bash
-uvx copier copy --trust gh:<your-user>/repo-template my-project
-cd my-project && git init && uv sync && uv run pre-commit install
+curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
-Then open Claude Code and say "let's kick off the project".
 
-Pull later template improvements into an existing project:
+Then:
+
 ```bash
-uvx copier update
+uvx copier copy --trust gh:Gjorgji-Noveski/repo-template my-project
+cd my-project
+git init && uv sync && uv run pre-commit install
 ```
 
-## What you get
-| File | Purpose | Changes |
-|---|---|---|
-| `CLAUDE.md` (+ `AGENTS.md` symlink) | Stable rules for agents: YAGNI, read the goal, plan first, offer ADRs | Rarely |
-| `GOAL.md` | Current objective, active work, abandoned work | When direction changes |
-| `CHECKLIST.md` | Kickoff questions: data, systems, compliance, delivery | At kickoff |
-| `adr/` | Decision records: what we decided and why | Append-only |
-| `docs/architecture.md` | Mermaid diagram of the system | When components change |
-| `experiments/` | Throwaway exploration | Freely |
-| `.claude/skills/` | `adr`, `pr`, `architecture`: trigger by asking in plain words | |
-| `.pre-commit-config.yaml` | ruff, uv lock, hygiene, ADR reminder; works on any git host | |
+## How the workflow is envisioned if you are using this template
 
-## The workflow
-1. **Kickoff:** ask Claude to "go through CHECKLIST.md with me". It asks the questions one by one, then writes:
-   - `adr/0001`: what we're building (POC/MVP/production).
-   - `GOAL.md`: the objective and current work.
-   - `docs/architecture.md`: a simple diagram.
-2. **Each feature:** describe it → Claude plans → you approve → Claude builds → you review → "create a PR".
-3. **Along the way:** when a decision is made, Claude offers to write an ADR. The PR skill and a pre-commit hook remind you too.
+1. **Check you're ready.** Go through `CHECKLIST.md` by yourself or with your agent. Answering the checklist items ensures you don't miss anything.
+2. **Write the goal.** GOAL.md is where the project's goal should be. This is in 1 or 2 sentence max what are both us and the client envisioning getting at the end of the project
+3. **Create an Architecture Decision Record(ADR) 0001.** The first ADR tells us what we are building, the rest explain the decisions we took in this project moving forward. 
+3. **Sketch the architecture.** This solidifies in everyone's head what are the components you are planning on building, or what components already are relevant.
+4. **Build.** We build features as each person wants to. From time to time we create new ADRs, update the architecture diagram, and perhaps Goal. There are skills in place which the coding assistant should pick up that reminds you when a new ADR or update to architecture diagram needs to happen.
