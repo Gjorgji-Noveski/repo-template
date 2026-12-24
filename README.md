@@ -1,10 +1,10 @@
-# good-structured-harness
+# repo-template
 
 A [Copier](https://copier.readthedocs.io/) template for client projects worked on with coding agents (Claude Code, Codex, ...). It keeps the goal, decisions and architecture visible so the team and its agents stay on track.
 
 ## Use it
 ```bash
-uvx copier copy --trust gh:<your-user>/good-structured-harness my-project
+uvx copier copy --trust gh:<your-user>/repo-template my-project
 cd my-project && git init && uv sync && uv run pre-commit install
 ```
 Then open Claude Code and say "let's kick off the project".
@@ -27,6 +27,9 @@ uvx copier update
 | `.pre-commit-config.yaml` | ruff, uv lock, hygiene, ADR reminder; works on any git host | |
 
 ## The workflow
-1. **Kickoff:** checklist → ADR-0001 (what we're building, confirmed with the client) → GOAL.md → architecture diagram.
+1. **Kickoff:** open Claude Code and say "let's kick off the project". Claude walks through `CHECKLIST.md` with you, then writes:
+   - `adr/0001`: what we're building (POC/MVP/production). Confirm it with the client.
+   - `GOAL.md`: the objective and current work.
+   - `docs/architecture.md`: a simple diagram.
 2. **Each feature:** describe it → Claude plans → you approve → Claude builds → you review → "create a PR".
-3. **Decisions:** Claude offers an ADR when you make one; the PR skill and a pre-commit hook remind you too.
+3. **Along the way:** when a decision is made, Claude offers to write an ADR. The PR skill and a pre-commit hook remind you too.
