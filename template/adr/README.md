@@ -1,6 +1,6 @@
 # Architecture Decision Records
 
-One short file per important decision: what we decided, why, and what we gave up.
+One short file per important decision: what we decided and why. This makes it easier to track our own reasoning throughout the project. Can be helpful for staying on scope and writing up the final documentation for when the project ends.
 
 **Why:** code shows *what* was built, not *why*. Months later (or when someone new joins, or the client asks "why not X?"), these files answer it in a minute. They also stop us and the coding agent from re-proposing ideas we already dropped, and ADR-0001 makes sure we and the client agree on what we're building.
 
