@@ -13,7 +13,7 @@ Why we have to decide this now, and the constraints. 2-4 sentences.
 ## Decision
 We will ...
 
-<Example: We will call Claude through Amazon Bedrock in the client's AWS account.>
+<Example: We will call Sonnet through Amazon Bedrock in the client's AWS account.>
 
 ## Alternatives considered
 - Option: rejected because ...
