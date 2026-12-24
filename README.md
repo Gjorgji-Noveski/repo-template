@@ -20,14 +20,14 @@ uvx copier update
 | `CLAUDE.md` (+ `AGENTS.md` symlink) | Stable rules for agents: YAGNI, read the goal, plan first, offer ADRs | Rarely |
 | `GOAL.md` | Current objective, active work, abandoned work | When direction changes |
 | `CHECKLIST.md` | Kickoff questions: data, systems, compliance, delivery | At kickoff |
-| `adr/` | Decision records (Nygard + date, scope, alternatives) | Append-only |
+| `adr/` | Decision records: what we decided and why | Append-only |
 | `docs/architecture.md` | Mermaid diagram of the system | When components change |
 | `experiments/` | Throwaway exploration | Freely |
-| `.claude/skills/` | `kickoff`, `adr`, `pr`: trigger by asking in plain words | |
+| `.claude/skills/` | `adr`, `pr`: trigger by asking in plain words | |
 | `.pre-commit-config.yaml` | ruff, uv lock, hygiene, ADR reminder; works on any git host | |
 
 ## The workflow
-1. **Kickoff:** open Claude Code and say "let's kick off the project". Claude walks through `CHECKLIST.md` with you, then writes:
+1. **Kickoff:** ask Claude to "go through CHECKLIST.md with me". It asks the questions one by one, then writes:
    - `adr/0001`: what we're building (POC/MVP/production). Confirm it with the client.
    - `GOAL.md`: the objective and current work.
    - `docs/architecture.md`: a simple diagram.
