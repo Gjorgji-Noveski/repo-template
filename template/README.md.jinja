@@ -12,11 +12,12 @@ uv run pre-commit install
 
 ## How we work
 
-1. **Kickoff.** Go through `CHECKLIST.md` (or ask your coding assistant: "go through CHECKLIST.md with me"). Make sure we know where the data is, what we integrate with, any compliance rules, and what "done" means. Record the result in `adr/0001`.
+1. **Kickoff.** Go through `CHECKLIST.md` (or ask your coding assistant: "go through CHECKLIST.md with me"). Make sure we know where the data is, what we integrate with, any compliance rules, and what "done" means.
 2. **Set the goal.** Fill in `GOAL.md`: high level objective of the project (e.g., We are bulding an automated document extractor in order to speed up document processing times for the client).
-3. **Design the architecture.** Draw the planned system in `docs/architecture.md`.
-4. **Build.** Per feature: describe it, build it, review it, create a PR.
-5. **Update as you go.**
+3. **Write ADR 0001.** `adr/0001`: what we're building (POC/MVP/Production), what's in and out, key constraints. Later ADRs record the decisions we make along the way.
+4. **Design the architecture.** Draw the planned system in `docs/architecture.md`.
+5. **Build.** Per feature: describe it, build it, review it, create a PR.
+6. **Update as you go.**
    - Made a decision (tech choice, dropped approach, experiment result)? Write an ADR.
    - Added or removed a component or external service? Update `docs/architecture.md`.
    - `GOAL.md` changes only when there is a fundamental difference to the goal of this project, or if we have more clarity as we work.
