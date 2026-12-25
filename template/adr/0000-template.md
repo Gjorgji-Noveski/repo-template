@@ -3,7 +3,6 @@
 
 - Status: Proposed        <!-- Proposed | Accepted | Superseded by NNNN -->
 - Date: YYYY-MM-DD
-- Scope: POC              <!-- POC | MVP | Production -->
 
 ## Context
 Why we have to decide this now, and the constraints. 2-4 sentences.
