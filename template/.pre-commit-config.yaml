@@ -10,7 +10,7 @@ repos:
     hooks:
       - id: adr-reminder
         name: ADR reminder (warning only)
-        entry: python3 scripts/adr_reminder.py
+        entry: uv run --no-project python scripts/adr_reminder.py
         language: system
         files: ^pyproject\.toml$
         pass_filenames: false
