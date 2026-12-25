@@ -12,6 +12,7 @@ Client: {{ client }}. Scope: {{ scope }} (see `adr/0001-*`).
 - Keep diffs small and on one topic. Don't refactor unrelated code.
 - `experiments/` holds exploration. Product code lives in `src/`. Never import from `experiments/` in `src/`.
 - If a request, the docs and the code (including code you're about to write) disagree, stop and ask which is right.
+- Comments and docstrings say what the code does now. Don't mention bugs you fixed, approaches you dropped, or what the code used to do. That goes in the commit message, or in an ADR if it was a decision.
 
 ## Decisions (ADRs)
 When the user picks a technology, changes direction, abandons an approach, adds or removes a dependency or component, or concludes an experiment, offer in one line to draft an ADR (the `adr` skill). Don't nag: offer once per decision.
