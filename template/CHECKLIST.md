@@ -8,7 +8,6 @@ Go through this at kickoff, e.g. ask your coding assistant: "go through CHECKLIS
 - [ ] Data locations (where it lives, who grants access)
 
 ## System
-- [ ] Critical components (what must not break)
 - [ ] Existing client systems to integrate with
 - [ ] Deployment target and environments (dev/prod, cloud account)
 - [ ] Auth and access (who uses it, how they log in)
