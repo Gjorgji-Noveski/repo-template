@@ -3,7 +3,7 @@
 Client: {{ client }}. Scope: {{ scope }} (see `adr/0001-*`).
 
 ## Read first
-- `GOAL.md`: what we're trying to achieve now. Every change must serve it. If a request doesn't, say so before starting.
+- `GOAL.md`: what we're trying to achieve, and what we're still assuming. Every change must serve the goal. If a request doesn't, or it relies on an unconfirmed assumption, say so before starting.
 - `adr/`: decisions already made. Don't re-propose a superseded approach.
 - `docs/architecture.md`: the shape of the system.
 
@@ -17,7 +17,7 @@ Client: {{ client }}. Scope: {{ scope }} (see `adr/0001-*`).
 When the user picks a technology, changes direction, abandons an approach, adds or removes a dependency or component, or concludes an experiment, offer in one line to draft an ADR (the `adr` skill). Don't nag: offer once per decision.
 
 ## This file
-Only stable rules go here. No status, todos, or findings: status goes in `GOAL.md`, decisions in `adr/`.
+Only stable rules go here. No status, todos, or findings. Assumptions and open questions go in `GOAL.md`, decisions in `adr/`. Don't track day-to-day status in any of these files.
 
 ## Commands
 - Install: `uv sync`

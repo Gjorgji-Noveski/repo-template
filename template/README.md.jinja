@@ -20,12 +20,12 @@ uv run pre-commit install
 6. **Update as you go.**
    - Made a decision (tech choice, dropped approach, experiment result)? Write an ADR.
    - Added or removed a component or external service? Update `docs/architecture.md`.
-   - `GOAL.md` changes only when there is a fundamental difference to the goal of this project, or if we have more clarity as we work.
+   - Goal changed, or an assumption was confirmed or proven wrong? Update `GOAL.md`. Don't track day-to-day status in it.
 
 ## Layout
 | Path | What |
 |---|---|
-| `GOAL.md` | Current objective and scope |
+| `GOAL.md` | Objective, assumptions and what's out of scope |
 | `CHECKLIST.md` | Kickoff questions |
 | `adr/` | Decision records: why things are the way they are |
 | `docs/` | Architecture and other docs |

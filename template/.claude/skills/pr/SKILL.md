@@ -9,7 +9,7 @@ description: Use when the user asks to create a PR, pull request or merge reques
 Run `git status` and `git diff` (against the default branch if already committed).
 - **Scope:** does every change serve the task? Point out unrelated edits, debug code, dead code or speculative abstractions (YAGNI) and offer to remove them before going on.
 - **Size:** if the diff mixes unrelated topics or is very large, suggest splitting it.
-- **Goal:** read `GOAL.md`. Ask: "Does this change GOAL.md?" (finished workstream, new one, something dropped). Update it if yes.
+- **Goal:** read `GOAL.md`. Ask: "Does this change GOAL.md?" (direction changed, something dropped, an assumption confirmed or proven wrong). Update it if yes.
 - **Decision:** if the diff adds or removes a dependency, adds a top-level module, changes `docs/architecture.md`, or moves code out of `experiments/`, and no ADR is in the diff, ask: "This looks like a decision. Draft an ADR?" Use the `adr` skill if yes.
 
 ## 2. Commit and push

@@ -1,6 +1,6 @@
 # Kickoff checklist
 
-Go through this at kickoff, e.g. ask your coding assistant: "go through CHECKLIST.md with me". Answer each item or mark it **Out of scope**. Unknowns become questions for the client.
+Go through this at kickoff, e.g. ask your coding assistant: "go through CHECKLIST.md with me". Answer each item or mark it **Out of scope**. Unknowns go in `GOAL.md` under "Assumptions and open questions", so we remember to ask the client.
 
 ## Data
 - [ ] Volume of data (now and expected growth)
