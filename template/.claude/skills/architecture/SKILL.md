@@ -14,6 +14,6 @@ description: Use when the user asks to draw, update, review or explain the archi
    - Mermaid `flowchart LR`. At most ~10 nodes; group anything smaller. `[( )]` for stores and external services, `[ ]` for our components.
    - Label arrows only when the data flow isn't obvious (`-->|events|`).
    - One line per component and per external dependency: what it does, or what we use it for.
-   - Only what exists now.
+   - Keep parts that aren't built yet, labelled `(planned)`, and drop the label once they are. Remove a part only if it was deleted from the code or the user or an ADR says it was dropped. If you can't tell, ask.
 5. If a component or external dependency was added or removed and no ADR covers it, offer in one line to draft one (the `adr` skill).
 6. Show the user the diff of the doc.
