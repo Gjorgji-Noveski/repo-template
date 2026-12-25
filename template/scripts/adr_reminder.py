@@ -1,5 +1,6 @@
 """Warn (never block) when dependencies change without a new ADR in the same commit."""
 
+import re
 import subprocess
 import tomllib
 
@@ -12,9 +13,10 @@ def git(*args: str) -> str:
 
 def deps(toml_text: str) -> set[str]:
     try:
-        return set(tomllib.loads(toml_text).get("project", {}).get("dependencies", []))
+        specs = tomllib.loads(toml_text).get("project", {}).get("dependencies", [])
     except tomllib.TOMLDecodeError:
         return set()
+    return {re.split(r"[^\w.-]", spec.strip(), maxsplit=1)[0].lower() for spec in specs}
 
 
 before = deps(git("show", "HEAD:pyproject.toml"))
