@@ -6,10 +6,12 @@ project_name:
   help: Project name (human readable)
 project_slug:
   type: str
-  default: "{{ project_name | lower | replace(' ', '-') }}"
+  default: "{{ project_name | lower | regex_replace('[^a-z0-9]+', '-') | regex_replace('^-|-$', '') }}"
+  validator: "{% if not project_slug | regex_search('^[a-z0-9]+(-[a-z0-9]+)*$') %}Use lowercase letters, digits and single hyphens, e.g. acme-extractor{% endif %}"
 package_name:
   type: str
-  default: "{{ project_slug | replace('-', '_') }}"
+  default: "{{ project_slug | replace('-', '_') | regex_replace('^(?=[0-9])', 'app_') }}"
+  validator: "{% if not package_name | regex_search('^[a-z][a-z0-9_]*$') %}Use lowercase letters, digits and underscores, starting with a letter, e.g. acme_extractor{% endif %}"
 client:
   type: str
   help: Client name
