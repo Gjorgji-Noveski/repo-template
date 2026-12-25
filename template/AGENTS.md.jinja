@@ -9,9 +9,9 @@ Client: {{ client }}. Scope: {{ scope }} (see `adr/0001-*`).
 
 ## How to work
 - YAGNI. Build the smallest thing that solves today's task. No speculative abstractions, options, or layers.
-- Duplication is fine until the third copy.
 - Keep diffs small and on one topic. Don't refactor unrelated code.
 - `experiments/` holds throwaway exploration. Product code lives in `src/`. Never import from `experiments/` in `src/`.
+- If a request, the docs and the code (including code you're about to write) disagree, stop and ask which is right.
 
 ## Decisions (ADRs)
 When the user picks a technology, changes direction, abandons an approach, adds or removes a dependency or component, or concludes an experiment, offer in one line to draft an ADR (the `adr` skill). Don't nag: offer once per decision.
